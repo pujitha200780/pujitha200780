@@ -32,3 +32,6 @@
 <a href="https://www.linkedin.com/in/vatti-pujitha-775b68438" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
+<a href="mailto:pujithavatti20@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
