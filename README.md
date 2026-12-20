@@ -27,4 +27,8 @@
 ## 📫 Connect With Me
 
 - GitHub: pujitha200780
+## 🌐 Connect With Me
 
+<a href="https://www.linkedin.com/in/vatti-pujitha-775b68438" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
